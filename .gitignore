@@ -1,0 +1,7 @@
+.vs/
+.idea/
+__pycache__/
+*.pyc
+*.suo
+*.user
+~$*

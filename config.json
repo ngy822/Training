@@ -1,0 +1,15 @@
+{
+  "sample_hz": 1000,
+  "filter_hz": 50,
+  "base_stride": 5,
+  "residual_cut_hz": 1,
+  "window": 119,
+  "cycles": 3,
+  "max_epochs_per_stage": 100,
+  "patience": 10,
+  "min_improvement": 1e-05,
+  "tcn_epochs": 60,
+  "batch_size": 50,
+  "lr": 0.0005,
+  "seed": 42
+}

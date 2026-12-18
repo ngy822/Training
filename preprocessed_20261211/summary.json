@@ -1,0 +1,418 @@
+{
+  "settings": {
+    "sample_hz": 1000,
+    "filter_order": 5,
+    "filter_hz": 50,
+    "filter_method": "sosfiltfilt",
+    "derivative": "second-order central differences",
+    "trim_each_end_samples": 100,
+    "base_stride": 5,
+    "position_scale": [
+      -0.017453292519943295,
+      -0.017453292519943295,
+      0.001
+    ],
+    "position_offset": [
+      1.9460421159736774,
+      -0.017453292519943295,
+      1.01
+    ],
+    "effort_sign": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "time_origin": "original CSV, retained samples 0.100 to 9.899 s",
+    "efficiency_convention": 1.0,
+    "effort_sign_status": "Assumes positive drive feedback aligns with positive encoder motion",
+    "fixed_payload": true,
+    "free_space": true,
+    "note": "50 Hz baseline retained. No outlier deletion or delay shift. No TCN residuals yet."
+  },
+  "trials": [
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_01_134414582217490000.csv",
+      "sha256": "2bb46bc9ed6a55cb2afc515d7fda416238c33d76e911fe142733526514b8ae7e",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        44.53167984878547,
+        -81.86999345827094,
+        471.00911747169494
+      ],
+      "encoder_min": [
+        40.561578369140626,
+        -89.00204315185547,
+        464.4609832763672
+      ],
+      "encoder_max": [
+        47.52681770324707,
+        -75.77431869506836,
+        475.9967803955078
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.234095722972949,
+        0.28168739285572286,
+        0.13929539233181742
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.09033745823616712,
+        0.17876184810194928,
+        0.020177213400085492
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_02_134414537744930000.csv",
+      "sha256": "368bc834c71592523135248814fc1c36d6b448d2ab32dbaf89fbcd51c6ea500d",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        52.29264851909651,
+        -51.814937126884445,
+        349.9972737045288
+      ],
+      "encoder_min": [
+        48.522041702270506,
+        -58.76545028686524,
+        342.7035331726074
+      ],
+      "encoder_max": [
+        55.46920509338379,
+        -45.750252914428714,
+        356.8878746032715
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.7479818186495457,
+        0.7238354297611771,
+        0.0976178160527752
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.12049964420723924,
+        0.21072513711750673,
+        0.021686451745495106
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_03_134414539358620000.csv",
+      "sha256": "1c9a2f95f78235f3a5609dbf450ab0cdb9df4cd694d3703b66261afc4a0ce317",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        60.17519962909693,
+        -63.27486710060141,
+        400.47024968719484
+      ],
+      "encoder_min": [
+        56.81107521057129,
+        -68.91475067138673,
+        395.97782135009766
+      ],
+      "encoder_max": [
+        63.56026496887207,
+        -56.08298034667969,
+        406.8729019165039
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.6903371616850951,
+        2.2393544573673374,
+        0.09100654213556325
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.10178376444458515,
+        0.20255131277790994,
+        0.020340295614484916
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_04_134414542465540000.csv",
+      "sha256": "6160686e0ca8ae0705fda4d4da3f9efbe79df1e35697db42e39e12d2b6546393",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        67.49484108398445,
+        -74.79999279876722,
+        449.9996142253876
+      ],
+      "encoder_min": [
+        64.7574073791504,
+        -80.59234371185303,
+        443.164119720459
+      ],
+      "encoder_max": [
+        71.23888092041015,
+        -67.47917919158935,
+        457.4625778198242
+      ],
+      "max_abs_acc_before_trim_SI": [
+        1.4805550363483633,
+        2.5045590064665113,
+        0.09941848144734422
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.09472921672082357,
+        0.1792751670448567,
+        0.022443904845736995
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_05_134414554158280000.csv",
+      "sha256": "eba7c23b7c0cc301186c694cfcbcf47c737743a84848bc5003eca151c2a98e57",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        74.99503767494214,
+        -28.299996199264452,
+        500.0075885925293
+      ],
+      "encoder_min": [
+        72.2017261505127,
+        -34.5630844116211,
+        493.5049247741699
+      ],
+      "encoder_max": [
+        78.96436042785645,
+        -21.28275260925293,
+        504.7679328918457
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.08462267378495092,
+        0.8530667741646347,
+        0.021175392161953965
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.07962974615804974,
+        0.211605077626853,
+        0.021175392161953965
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_06_134414557741670000.csv",
+      "sha256": "760ed66caf6168b0dc85c1b242837d5bc939f4b18f74b2eaf948df7ad6ee5d68",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        82.49614568206805,
+        -16.700008083858467,
+        550.0025293159484
+      ],
+      "encoder_min": [
+        79.77245635986328,
+        -23.55425491333008,
+        542.5018882751465
+      ],
+      "encoder_max": [
+        86.53486404418946,
+        -10.575789642333985,
+        556.6854667663574
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.9140019553155465,
+        1.6960226631376751,
+        0.060994247430556925
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.085433351587616,
+        0.21701881523089606,
+        0.0270942379643202
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_07_134414559725350000.csv",
+      "sha256": "4740adfc7896a97e4f2d6d0ef22f61514d4dba24748a87c9c526b45eb225cd40",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        37.49745643924717,
+        -86.39999469806692,
+        249.99184493637085
+      ],
+      "encoder_min": [
+        34.66338615417481,
+        -93.85448970794678,
+        244.55425262451172
+      ],
+      "encoder_max": [
+        41.510700988769536,
+        -81.01971015930177,
+        256.6023826599121
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.15298436628619072,
+        0.19229512565610563,
+        0.08014669905520577
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.08276164481513248,
+        0.19229512565610563,
+        0.022245213393556895
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_08_134414560992190000.csv",
+      "sha256": "557dbe1a90735e9f81a60e4dde3079c5c39319e7ce87288da74a0c957d238934",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        29.99915005462648,
+        -97.99999245037085,
+        199.99497278213502
+      ],
+      "encoder_min": [
+        26.89248161315918,
+        -105.00956954956055,
+        193.57336044311523
+      ],
+      "encoder_max": [
+        33.892228317260745,
+        -91.66448707580567,
+        207.40636825561523
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.7153728688868988,
+        2.0096957927817627,
+        0.07960693876318814
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.08443887417053375,
+        0.26209956066614026,
+        0.021509592718071957
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_09_134414583669720000.csv",
+      "sha256": "93bb12f70803eee3d4222e8df0e7d87b3b3394f0f9771fdf5af8c02b123a386a",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        22.50167522827153,
+        -109.60000782440203,
+        150.00725043296814
+      ],
+      "encoder_min": [
+        19.26280288696289,
+        -116.1076509475708,
+        143.30255508422852
+      ],
+      "encoder_max": [
+        26.096899795532227,
+        -103.20102767944336,
+        156.0609245300293
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.10926414539813578,
+        1.9750571137455708,
+        0.036516484391846404
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.09107628268223422,
+        0.1847871864413264,
+        0.023957210049108113
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_10_134414563955990000.csv",
+      "sha256": "eedbd8d663f39603011a479a2bb55a7cd2fce84d219b4789a94001028c2b8911",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        15.004301326789859,
+        -121.20000157098738,
+        100.00722928619385
+      ],
+      "encoder_min": [
+        11.430436706542968,
+        -126.07460918426514,
+        92.80355453491211
+      ],
+      "encoder_max": [
+        18.081171798706055,
+        -113.7116735458374,
+        106.05649948120117
+      ],
+      "max_abs_acc_before_trim_SI": [
+        0.11344467137908154,
+        0.2892878599776161,
+        0.12193362286527787
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.08724588757003104,
+        0.2457011973322487,
+        0.021131108252081532
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_11_134414567355900000.csv",
+      "sha256": "4b1c5b443a973c83ca470ecb197b98acdd7ce6421e7d1c2479fb3f28a8380ce0",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        55.00523511131294,
+        -25.111033540191684,
+        52.37119385719299
+      ],
+      "encoder_min": [
+        51.1278133392334,
+        -31.39006805419922,
+        45.79195022583008
+      ],
+      "encoder_max": [
+        57.72886276245117,
+        -18.108814430236816,
+        59.16444778442383
+      ],
+      "max_abs_acc_before_trim_SI": [
+        1.1702716870010121,
+        0.9115822702937537,
+        0.05325215601814648
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.08907720813744469,
+        0.23375459931584963,
+        0.024223802685963136
+      ]
+    },
+    {
+      "source": "G:\\Project_File\\LNG\\model\\Train_data\\recordings\\torque_raw\\trial_12_134414569806220000.csv",
+      "sha256": "c89a600765f446266c2335613686188abd23682255bb92126c53a3c79e9e82db",
+      "raw_rows": 10000,
+      "full_rate_rows": 9800,
+      "base_rows": 1960,
+      "encoder_center": [
+        71.18374857708004,
+        -10.51845238895414,
+        216.02658945655824
+      ],
+      "encoder_min": [
+        67.16373596191407,
+        -16.362729835510255,
+        210.4568862915039
+      ],
+      "encoder_max": [
+        73.97600440979004,
+        -3.734924125671387,
+        222.9251480102539
+      ],
+      "max_abs_acc_before_trim_SI": [
+        1.0240338894629275,
+        1.631224563529432,
+        0.022478967520722648
+      ],
+      "max_abs_acc_after_trim_SI": [
+        0.08961990713429735,
+        0.16644391903630762,
+        0.022478967520722648
+      ]
+    }
+  ]
+}
