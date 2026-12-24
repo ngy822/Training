@@ -1,0 +1,4 @@
+F:\conda_envs\Python310\lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+PASS 12 input files, checkpoint reload and independent window inference, Jacobian 5.355413890129057e-10
+10 ms constant residual baseline {'trial_11': [36.61158877962291, 13.354115409924182, 38.90197558150971], 'trial_02': [44.787308720367704, 13.63138540253557, 39.84241875673965], 'trial_09': [32.9426411142941, 13.621586475846629, 34.25542364496687]}

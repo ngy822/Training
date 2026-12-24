@@ -1,0 +1,28 @@
+{
+  "sample_hz": 1000,
+  "filter_hz": 50,
+  "base_stride": 5,
+  "residual_cut_hz": 1,
+  "window": 119,
+  "cycles": 2,
+  "max_epochs_per_stage": 38,
+  "patience": 7,
+  "min_improvement": 1e-05,
+  "tcn_epochs": 60,
+  "batch_size": 1024,
+  "lr": 0.003,
+  "seed": 42,
+  "scaled_friction": true,
+  "softplus_diagonal": true,
+  "huber_epochs": 18,
+  "inertia_floor": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "tcn_lr": 0.001,
+  "tcn_patience": 10,
+  "auxiliary_weight": 3.0,
+  "chunk_size": 384,
+  "chunk_batch": 8
+}
